@@ -57,7 +57,7 @@ public class BookController {
     	    }
      }
      
-//----------------------------------UPDATE  THE  DAT  OF  BOOK  IN  THE  LIST-------------------------------------------------------------------------     
+//----------------------------------UPDATE  THE  DATA  OF  BOOK  IN  THE  LIST-------------------------------------------------------------------------     
 	
      @PutMapping("/{id}")
      public Book updatebook(@RequestBody Book book , @PathVariable int id) {
